@@ -1,0 +1,38 @@
+{% extends "_baseLayout.njk" %}
+
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-8 col-lg-6">
+    <div class="card shadow-sm">
+      <div class="card-body">
+
+        <h1 class="h4 mb-3">New message</h1>
+
+        <form action="/" method="POST">
+
+          <div class="mb-3">
+            <label for="message" class="form-label">Enter your message:</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              class="form-control"
+            >{{ oldValue }}</textarea>
+          </div>
+
+          {% if error %}
+            <div class="alert alert-danger" role="alert">
+              {{ error }}
+            </div>
+          {% endif %}
+
+          <button type="submit" class="btn btn-primary">
+            Create link
+          </button>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

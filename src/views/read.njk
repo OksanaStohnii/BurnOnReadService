@@ -1,0 +1,27 @@
+{% extends "_baseLayout.njk" %}
+
+{% block body %}
+<div class="row justify-content-center">
+  <div class="col-md-8 col-lg-6">
+    <div class="card shadow-sm">
+      <div class="card-body">
+
+        <h2 class="h4 mb-3">Message</h2>
+
+        <div class="border rounded p-3 bg-light mb-3">
+          <div class="message">{{ message | safe }}</div>
+        </div>
+
+        <p class="text-muted">
+          This message has now been deleted and cannot be viewed again.
+        </p>
+
+        <a href="/" class="btn btn-primary mt-3">
+          Create new message
+        </a>
+
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
