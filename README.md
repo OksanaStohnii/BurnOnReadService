@@ -21,17 +21,17 @@ A message can be viewed only once — after that it is permanently deleted from 
 ### Project setup
 
 ```bash
-$ npm install
+npm install
 ```
 
 ### Start the server
 
 ```bash
-$ npm run dev
+npm run dev
 ```
 
 ### The app will be available at:
 
 ```bash
-$ http://localhost:3000
+http://localhost:3000
 ```
